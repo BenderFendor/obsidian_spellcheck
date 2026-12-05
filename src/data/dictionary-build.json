@@ -1,24 +1,24 @@
 {
   "sources": {
     "esdb": {
-      "revision": "7f2f4078354752045ee16a041605686561122185",
-      "sha256": "45a4dd29b86234fbabce26f33272466bb5572db6fdca1470c4f218e6b666a56d"
+      "revision": "7445e8f6c184589eda7f7ed710c36e985ff21f93",
+      "sha256": "42a109ffbee3a9e810e6fbf7b2d14ff8aef6133477e4ef1428ac0a6a7520dbc0"
     },
     "simplewiktionary": {
-      "revision": "2026-09-01",
-      "sha256": "ea4342525a35eb32e70f5d9945398f06d4f6160af25b0c340fc84662d27efcdf"
+      "revision": "2026-10-02",
+      "sha256": "ddcd73f43d23daff9c38510e8f7a63c5a7262dc962f7cce85f105da4c418e79f"
     },
     "wikipedia": {
-      "revision": "20261010",
-      "sha256": "98c6fa3484121c6a9adbadeb9a4c538adcf86fcc948155c0a6c4b2852bfbc2fe"
+      "revision": "20261204",
+      "sha256": "85431d31c3d0d572afd801d8c943ee67f8cc6fa4c7b86f814651d73b074c5ec6"
     }
   },
   "counts": {
     "esdb": 88866,
-    "simplewiktionary": 50850,
-    "wikipedia_topical": 6182,
+    "simplewiktionary": 50935,
+    "wikipedia_topical": 6209,
     "wikipedia_standalone": 120000,
-    "wikipedia": 477739,
-    "total": 537676
+    "wikipedia": 478706,
+    "total": 538626
   }
 }
